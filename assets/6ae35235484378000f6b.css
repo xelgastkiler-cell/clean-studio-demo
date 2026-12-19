@@ -181,3 +181,54 @@ body.public-site.emerald-motion{overflow-x:clip}
  .public-site.emerald-motion #full-calculator .calc-intro>p{font-size:12px;line-height:1.45;margin:4px 0}
  .public-site.emerald-motion #full-calculator .booking-steps{margin:8px 0 2px}
 }
+
+/* Local CMS-approved accent presets; preserve Emerald Motion surfaces and contrast. */
+.emerald-motion.cms-palette-gold{--lime:#f3d78f;--gold:#f5db9a}
+.emerald-motion.cms-palette-gold .primary{background:linear-gradient(180deg,#ffedb8,#eac375);color:#202314;border-color:#f7dfa1}
+.emerald-motion.cms-palette-gold :is(em,.kicker){color:#f3d78f}
+.emerald-motion.cms-palette-mint{--lime:#a0f1ce;--gold:#e9d79a}
+.emerald-motion.cms-palette-mint .primary{background:linear-gradient(180deg,#d4ffe9,#8de4bb);color:#123025;border-color:#baf3d6}
+.emerald-motion.cms-palette-mint :is(em,.kicker){color:#a0f1ce}
+.emerald-motion.cms-logo-text :is(.header,.footer) .logo svg{display:none}
+.emerald-motion .cms-about p{max-width:75ch;overflow-wrap:anywhere}
+.emerald-motion .cms-contacts{display:flex;flex-wrap:wrap;align-items:center;gap:6px 12px;max-width:100%;overflow-wrap:anywhere}
+.emerald-motion .cms-contacts span{min-width:0}
+.emerald-motion .logo{overflow-wrap:anywhere}
+
+.emerald-motion .logo .cms-logo-image{width:38px;height:38px;object-fit:contain;flex-shrink:0}
+.emerald-motion .footer .logo .cms-logo-image{width:29px;height:29px}
+
+/* Reusable CMS blocks preserve the approved palette, fixed booking flow and responsive layout. */
+.emerald-motion .cms-block{padding:clamp(18px,3vw,34px);border:1px solid #b0bf7c59;border-radius:16px;background:linear-gradient(130deg,#254b38aa,#0b281ed9 70%);overflow-wrap:anywhere}
+.emerald-motion .cms-block h2{font-size:clamp(26px,3.1vw,40px);margin:0 0 10px}
+.emerald-motion .cms-block p{margin:6px 0;max-width:75ch;color:#d6e2ce}
+.emerald-motion .cms-block-banner{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap}
+.emerald-motion .cms-block-banner>div{flex:1 1 300px;min-width:0}
+.emerald-motion .cms-block-banner .primary{max-width:100%;text-align:center}
+.emerald-motion .cms-benefits{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(200px,100%),1fr));gap:10px;margin-top:14px}
+.emerald-motion .cms-benefits article{padding:14px;background:#183c2c;border:1px solid #b0bf7c38;border-radius:10px;min-width:0}
+.emerald-motion .cms-benefits h3{font-size:21px;margin:0 0 5px}
+.emerald-motion .cms-block-image{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:20px;align-items:center}
+.emerald-motion .cms-block-image img{width:100%;height:auto;max-height:380px;object-fit:contain;border-radius:10px}
+.emerald-motion .cms-footer-links{display:flex;flex-wrap:wrap;gap:6px 18px;max-width:100%;overflow-wrap:anywhere}
+.emerald-motion .cms-footer-text{flex-basis:100%;overflow-wrap:anywhere}
+.emerald-motion .cms-footer-text p{margin:4px 0}
+.emerald-motion .cms-inner-menu{display:none}
+.emerald-motion.cms-custom-menu .header nav{min-width:0;flex-wrap:wrap;gap:6px 12px;white-space:normal}
+.emerald-motion.cms-custom-menu .header nav a{white-space:normal;overflow-wrap:anywhere;line-height:1.3;max-width:150px}
+@media(max-width:1100px){.emerald-motion.cms-custom-menu .header nav{display:none}.emerald-motion.cms-custom-menu .cms-inner-menu{display:block;position:relative;z-index:20;min-width:0}.cms-inner-menu summary{cursor:pointer;padding:10px 12px;border:1px solid #b0bf7c59;border-radius:10px}.cms-inner-menu>div{position:absolute;right:0;top:100%;width:min(240px,calc(100vw - 40px));padding:8px;background:#103427;border:1px solid #d7c991a0;border-radius:10px}.cms-inner-menu>div a{display:block;padding:10px;overflow-wrap:anywhere}}
+@media(max-width:700px){.emerald-motion .cms-block-image{grid-template-columns:minmax(0,1fr)}.emerald-motion .cms-block-banner .primary{width:100%}}
+
+/* Additional CMS information pages, within the existing design system. */
+.emerald-motion .cms-info-page{max-width:900px;margin-inline:auto;overflow-wrap:anywhere}
+.emerald-motion .cms-info-page h1{font-size:clamp(30px,4vw,54px);line-height:1.14;margin:18px 0 12px}
+.emerald-motion .cms-info-page p{max-width:78ch;line-height:1.65;color:#d6e2ce}
+.emerald-motion .cms-page-intro{font-size:18px}
+.emerald-motion .cms-page-image{display:block;width:100%;height:auto;max-height:420px;object-fit:contain;border-radius:12px;margin:18px 0}
+.emerald-motion .hero-benefits article>div{min-width:0;overflow-wrap:anywhere}
+/* Плашки <noscript> на публичных страницах и в кабинетах (план NOJS-PLAN-2026-12-18) */
+.noscript-note{margin:0;padding:14px 18px;background:#0b2b20;color:#f6eed7;font:15px/1.5 Arial,sans-serif;border-bottom:1px solid #d6ee98}
+.noscript-note b{color:#fff}.noscript-note a{color:#dceca2}
+.noscript-note ul{margin:8px 0 0;padding-left:20px}
+.noscript-links{display:grid;gap:8px;margin:14px 0 0;padding:0;list-style:none}
+.noscript-links a{display:flex;align-items:center;min-height:44px;padding:0 14px;border:1px solid #d6ee98;border-radius:10px;color:#dceca2}

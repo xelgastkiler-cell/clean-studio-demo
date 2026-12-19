@@ -383,7 +383,7 @@
 .public-site.emerald-motion .hero-feature:before{box-shadow:inset 0 1px 0 #fff3b59c,inset 1px 0 0 #dedea355,inset 0 0 18px #ebd7a112}
 .public-site.emerald-motion .hero-rays:before{background:radial-gradient(ellipse at 96% 0,#ffe5a43b,transparent 31%),radial-gradient(ellipse at 3% 100%,#b9e46525,transparent 31%)}
 .public-site.emerald-motion .hero-visual .hero-lens{background:radial-gradient(circle at 35% 30%,#f4dda33b,transparent 68%);border-color:#f9e6b5;box-shadow:0 0 18px #e8d9a53d,inset 0 0 9px #efe0aa33}
-.public-site.emerald-motion .object-card .object-photo:after{background:linear-gradient(180deg,transparent 8%,#102c1e16 36%,#09291dbf 68%,#09271df5 100%)}
+.public-site.emerald-motion .object-card .object-photo:after{background:linear-gradient(180deg,transparent 5%,#102c1e1f 26%,#09291dd9 52%,#09271df8 80%,#09271d 100%)}
 .public-site.emerald-motion .object-arrow{border-color:#b9c58091;background:radial-gradient(circle at 35% 24%,#a9c87583,#465c37)}
 .public-site.emerald-motion .compact-result:before{height:2px;left:10%;right:10%;background:linear-gradient(90deg,transparent,#fff7ce 50%,transparent);box-shadow:0 0 12px #f4eb9c90}
 .public-site.emerald-motion .proof-strip{border-radius:30px;box-shadow:inset 0 1px 0 #fdf0b759,0 7px 23px #00150d66}
@@ -487,3 +487,91 @@
  .public-site.emerald-motion .footer{padding-bottom:95px}
 }
 @media(prefers-reduced-motion:reduce){.public-site.emerald-motion :is(.quality-grid article,.situations article,.factor-grid article){transition:none!important;transform:none!important}}
+
+/* Local CMS palette overrides for the high-specificity reference hero. */
+.public-site.emerald-motion.cms-palette-gold :is(.hero-feature,.compact-result) .primary{background:linear-gradient(180deg,#ffedb8,#eac375);color:#202314;border-color:#f7dfa1;box-shadow:inset 0 1px 0 #fff4cf,0 0 21px #eac37540}
+.public-site.emerald-motion.cms-palette-mint :is(.hero-feature,.compact-result) .primary{background:linear-gradient(180deg,#d4ffe9,#8de4bb);color:#123025;border-color:#baf3d6;box-shadow:inset 0 1px 0 #e4fff1,0 0 21px #8de4bb40}
+.emerald-motion.cms-custom-brand .emerald-logo{max-width:min(230px,45%);white-space:normal}
+.emerald-motion.cms-custom-brand .emerald-logo>span{min-width:0;overflow-wrap:anywhere;font-size:clamp(15px,2.1vw,24px)}
+.emerald-motion.cms-custom-brand .footer-brand{white-space:normal;overflow-wrap:anywhere}
+
+@media(max-width:1100px){
+ .public-site.emerald-motion.cms-custom-menu .emerald-header nav{display:none}
+ .public-site.emerald-motion.cms-custom-menu .mobile-menu{display:block;position:relative;flex:0 0 auto;z-index:20}
+ .public-site.emerald-motion.cms-custom-menu .mobile-menu summary{display:grid;place-items:center;width:39px;height:39px;border:1px solid #b4c58d55;border-radius:11px;color:#e8efcb;list-style:none;cursor:pointer}
+ .public-site.emerald-motion.cms-custom-menu .mobile-menu:not([open]) .mobile-links{display:none}
+ .public-site.emerald-motion.cms-custom-menu .mobile-links{position:absolute;right:0;top:47px;width:min(265px,calc(100vw - 34px));display:grid;gap:2px;background:#103427;border:1px solid #d7c991a0;border-radius:12px;padding:8px;box-shadow:0 18px 40px #0009}
+ .public-site.emerald-motion.cms-custom-menu .mobile-links a{display:block;padding:12px;font-size:14px;overflow-wrap:anywhere}
+}
+
+/* §43: keep decorative effects quiet outside the viewport and on low-resource devices. */
+.public-site.emerald-motion.motion-background-paused :is(.ambient-paths,.silk-ribbons),
+.public-site.emerald-motion.motion-background-paused .ambient-stage:before,
+.public-site.emerald-motion.motion-hero-paused .hero-lens,
+.public-site.emerald-motion.motion-hero-paused .hero-rays:after{animation-play-state:paused}
+.public-site.emerald-motion.motion-lite :is(.ambient-paths,.silk-ribbons,.hero-lens),
+.public-site.emerald-motion.motion-lite .ambient-stage:before,
+.public-site.emerald-motion.motion-lite .hero-rays:after{animation:none}
+.public-site.emerald-motion.motion-lite .reveal.motion-pending{opacity:1;transform:none}
+.public-site.emerald-motion.motion-lite .reveal.motion-visible{transition:none}
+.public-site.emerald-motion.motion-lite :is(.object-card,.hero-visual img,.object-photo img){transform:none}
+.public-site.emerald-motion.motion-lite .magnetic{translate:none}
+
+/* §44: минимальный кегль на узком экране — не ниже 12 px, межстрочный не ниже 1.3 (задача «Мелкий текст на 390 px»). */
+@media(max-width:720px){
+.public-site.emerald-motion .noticebar{font-size:12px}
+.public-site.emerald-motion .kicker{font-size:12px}
+.public-site.emerald-motion .hero-eyebrow{font-size:12px}
+.public-site.emerald-motion .emerald-logo>span>small{font-size:12px;line-height:1.4}
+.public-site.emerald-motion .premium-seal>small{font-size:12px;line-height:1.3}
+.public-site.emerald-motion .hero-photo-label{font-size:12px;line-height:1.4}
+.public-site.emerald-motion .hero-benefits strong{font-size:12px;line-height:1.3}
+.public-site.emerald-motion .hero-benefits small{font-size:12px;line-height:1.3}
+.public-site.emerald-motion .object-caption small{font-size:12px;line-height:1.3}
+.public-site.emerald-motion .compact-fields>label{font-size:12px;line-height:1.3}
+.public-site.emerald-motion .compact-result>span{font-size:12px;line-height:1.3}
+.public-site.emerald-motion .compact-result>p.fine{font-size:12px;color:#ffffff}
+.public-site.emerald-motion .motion-link,.public-site.emerald-motion .hero-feature .motion-link{font-size:12px}
+.public-site.emerald-motion .motion-link>span{font-size:12px}
+.public-site.emerald-motion .compact-intro>p{font-size:12px}
+.public-site.emerald-motion .process article p{font-size:12px}
+.public-site.emerald-motion .factor-grid article>span{font-size:12px}
+.public-site.emerald-motion .footer p{font-size:12px}
+}
+
+
+/* §45: подсказки полей формы заявки — 12 px и читаемый контраст (задача «Поля формы заявки»). */
+.public-site.emerald-motion p.fine.form-hint{font-size:12px;line-height:1.4;margin:5px 0 0;color:#e6efdf}
+
+/* §46: reflow 320 px — подпись логотипа скрыта, печать уходит под заголовок: ничего не выходит за 320. */
+@media(max-width:360px){
+.public-site.emerald-motion .emerald-logo>span>small{display:none}
+.public-site.emerald-motion #services .section-title{flex-wrap:wrap;row-gap:6px}
+}
+
+/* §47: печать публичных страниц — белый фон, чёрный текст, без шапки, меню, кнопок и форм. */
+@media print{
+:root{color-scheme:light}
+html,body{background:#fff!important;color:#000!important}
+body{font-size:11pt;line-height:1.45}
+body *{box-shadow:none!important;text-shadow:none!important}
+.skip-link,.emerald-header,.header,.mobile-menu,.mobile-dock,.emerald-header-actions,.header-account,nav,footer,
+.hero-actions,.hero-feature,.preview-guide,.preview-seo-links,.mobile-links,
+button,.primary,.outline,.cta,.actions,.linklist,
+.ambient-stage,.hero-rays,.hero-lens,.hero-visual-note,.premium-seal,
+.decor-extractor,.decor-canopy,.decor-botanical,.concept-decoration,.hero-photo-label,
+.compact-fields,form,input,select,textarea{display:none!important}
+html body,html body *{color:#000!important;background-color:transparent!important}
+html body{background:#fff!important}
+a{color:#000!important;text-decoration:underline;overflow-wrap:anywhere}
+a[href^="http"]:after{content:" (" attr(href) ")";font-size:9pt;color:#333!important}
+h1,h2,h3,.section-title{break-after:avoid}
+img{max-width:100%!important;height:auto!important;break-inside:avoid}
+.object-photo:after{display:none!important}
+.object-card,.glass-surface,.hero-shell,.hero-visual,.hero-benefits,.hero-copy,.factor-grid article,.process article,.faq details,details,article{break-inside:avoid;border-color:#999!important}
+table{width:100%!important;max-width:100%!important;table-layout:auto!important;border-collapse:collapse;font-size:10pt}
+thead{display:table-header-group}
+tr,th,td{break-inside:avoid}
+th,td{border-bottom:1px solid #999!important;padding:5px 6px!important}
+.noticebar{border-bottom:1px solid #999!important}
+}
